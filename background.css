@@ -1,0 +1,52 @@
+body{
+    margin:0;
+    background-color:#202020;
+    background-image:
+        linear-gradient(rgba(255,255,255,.02), rgba(255,255,255,.02)),
+        linear-gradient(90deg,#262626 50%,transparent 50%),
+        linear-gradient(#242424 50%,transparent 50%),
+        linear-gradient(90deg,#1d1d1d 50%,transparent 50%),
+        linear-gradient(#1b1b1b 50%,transparent 50%);
+    background-size:
+        100% 100%,
+        160px 160px,
+        160px 160px,
+        320px 320px,
+        320px 320px;
+    background-position:
+        0 0,
+        0 0,
+        80px 80px,
+        40px 40px,
+        200px 120px;
+    overflow-x:hidden;
+}
+
+body::before{
+    content:"";
+    position:fixed;
+    inset:0;
+    pointer-events:none;
+    background:
+        radial-gradient(circle at center,
+            transparent 45%,
+            rgba(0,0,0,.18) 100%);
+}
+
+body::after{
+    content:"";
+    position:fixed;
+    inset:0;
+    pointer-events:none;
+    opacity:.06;
+    background:
+        repeating-linear-gradient(
+            90deg,
+            transparent 0 120px,
+            rgba(255,255,255,.04) 120px 160px
+        ),
+        repeating-linear-gradient(
+            transparent 0 120px,
+            rgba(255,255,255,.04) 120px 160px
+        );
+}
